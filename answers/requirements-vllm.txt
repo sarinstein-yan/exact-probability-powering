@@ -1,0 +1,7 @@
+vllm==0.6.6.post1
+torch==2.5.1
+transformers==4.47.1
+tokenizers==0.21.0
+numpy<2
+huggingface_hub<1
+pyarrow==19.0.1

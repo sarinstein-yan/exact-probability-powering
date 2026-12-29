@@ -1,0 +1,11 @@
+name = "probability_powering"
+version = "0.1.0"
+defaultTargets = ["ProbabilityPowering"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.27.0"
+
+[[lean_lib]]
+name = "ProbabilityPowering"
